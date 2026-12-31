@@ -1,0 +1,12 @@
+{
+  "identifier": "koromo-tally",
+  "name": "Tally by koromo",
+  "version": "1.1.0",
+  "description": "Check your team's GitHub Copilot, Cursor, Claude Code and OpenAI API spend, find seats unused for 30 days, and watch Claude and ChatGPT rate limits and team budgets.",
+  "author": "koromo Inc.",
+  "authorUrl": "https://tally.koromo.io/",
+  "homepage": "https://tally.koromo.io/developers",
+  "cloudEndpoint": "https://tally.koromo.io/api/mcp",
+  "category": "developer",
+  "tags": ["copilot", "cursor", "claude-code", "ai-cost", "budgets"]
+}
